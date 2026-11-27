@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+<rect width="900" height="700" rx="36" fill="#eaf0ff"/>
+<circle cx="450" cy="245" r="115" fill="#b8c9f5"/>
+<path d="M225 620c18-155 106-235 225-235s207 80 225 235" fill="#2457d6"/>
+<circle cx="450" cy="245" r="85" fill="#f4d6c2"/>
+<path d="M365 230c8-85 156-118 181 0-25-20-47-31-86-31-40 0-67 12-95 31" fill="#17243a"/>
+<text x="450" y="670" text-anchor="middle" font-family="Arial" font-size="22" fill="#173c9d">Replace with your own portrait</text>
+</svg>
